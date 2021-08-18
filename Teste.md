@@ -1,4 +1,4 @@
 Qualquer tralha
 
 
-![](https://imgur.com/a/QInAPv5.png)
+![](https://media.discordapp.net/attachments/861346327559143444/877645655546400818/AS_divider.gif)
