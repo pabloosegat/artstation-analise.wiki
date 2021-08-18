@@ -1,1 +1,0 @@
-to ficando é loko
