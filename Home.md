@@ -1,6 +1,6 @@
 # Análise do Website ArtStation
 
 ## 1- Descrição do Website
-![](https://imgur.com/JZhZkOO.png)
+![](https://i.imgur.com/MdPCQIW.gif)
 
 Sem hashtags
