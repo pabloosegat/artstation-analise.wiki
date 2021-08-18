@@ -1,6 +1,6 @@
 ## Descrição do website
 * ### Visão Geral
-![](https://cdn.discordapp.com/attachments/699427501306544259/877654227361624134/unknown.png)
+
 * ### Facilidade de uso
 
 * ### Lista de features
@@ -8,3 +8,4 @@
 * ### Aplicações e benefícios
 
 * ### Área/nicho
+    ArtStation é uma comunidade que foi formada por artistas e empresas com o objetivo de criar um espaço onde essa comunidade possa compartilhar seus trabalhos, artes, futuros projetos
