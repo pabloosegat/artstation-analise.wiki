@@ -1,3 +1,11 @@
-# * asdfasdf1. asdfasdf> fasdfasdf
+# Análise do Website Artstation
 
-## Nomes: # Pablo Henrique Segat
+## Nomes/RA
+Pablo Henrique Segat/22007372
+Diogo Bites Faria de Paula/22007351
+
+## Participação e cada um
+# Pablo Henrique Segat
+    *
+# Diogo Bites Faria de Paula
+    * 
