@@ -1,7 +1,7 @@
 # Análise do Website Artstation
 
 ## Nomes/RA
-* Pablo Henrique Segat/22007372
+    * Pablo Henrique Segat/22007372
     * Diogo Bites Faria de Paula/22007351
 
 ## Participação e cada um
