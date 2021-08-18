@@ -1,6 +1,6 @@
 ## Descrição do website
 * ### Visão Geral
-![](https://www.psicologo.com.br/wp-content/uploads/sou-uma-pessoa-boa-ou-nao-1024x538.jpg)
+![](https://cdn.discordapp.com/attachments/699427501306544259/877654227361624134/unknown.png)
 * ### Facilidade de uso
 
 * ### Lista de features
