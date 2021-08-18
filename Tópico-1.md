@@ -8,3 +8,4 @@ o principal objetivo do website é arte porém não se limitando somente a um te
 
 ### Descrição em alto nível dos modelos de interação com o usuário.
 xxx
+![](https://img.olhardigital.com.br/wp-content/uploads/2019/01/20190115163721.jpg)
