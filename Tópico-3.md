@@ -2,9 +2,11 @@
 * ### Visão Geral
 
 * ### Facilidade de uso
+    O website é bem intuitivo e de fácil uso, pois seu design é simples, mesmo alguém que não seja familiarizado com o website, com pouco tempo de uso o usuário consegue navegar de forma tranquila. O foco do ArtStation é a arte, então seu design foi feito com poucos textos e mais foco nas imagens, projetos, produtos e notícias.
 
+    O site contém um header que está presente em todas as suas sessões, neste header há uma barra de pesquisa, opções de login/cadastro (muito simples e práticos) e nele é possível acessar as demais sessões disponibilizadas pelo website. O restante do conteúdo da página varia de qual sessão o usuário se encontra, mas em todas elas o acesso ao conteúdo é bastante objetivo. Em algumas das sessões há um footer na página, nele além de poder acessar as outras sessões, há links para contato e para as redes sociais do website.
 * ### Lista de features
-
+    Dentre os serviços disponibilizados pelo site estão materiais de estudo para desenvolvimento artístico, compra/venda de projetos, contratação de profissionais/artistas independentes, apoio aos artistas da comunidade, comparti  
 * ### Aplicações e benefícios
 
 * ### Área/nicho
