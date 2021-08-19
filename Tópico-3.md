@@ -6,7 +6,7 @@ as noticias dispostas logo após a a barra de opções faz também com que essa 
 
     logo após escolher um tema o site disponibiliza outra header para se especializar ainda mais profundamente em um assunto(se aplica em quase todas as opções do header inicial, menos a sessão "magazine")
     por exemplo a parte de aprendizado, abre novas sessões com relação a qual tema do aprendizado:
-https://media.discordapp.net/attachments/293857942824943617/878027822491369562/Captura_de_Tela_202.png?width=1038&height=584
+![](https://media.discordapp.net/attachments/293857942824943617/878027822491369562/Captura_de_Tela_202.png?width=1038&height=584)
     esse ideia de opções adentrando cada vez mais em um escopo de determinado tema é a principal navegação do site e por isso é bastante intuitivo.
 
 
