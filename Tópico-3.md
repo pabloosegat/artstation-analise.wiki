@@ -1,11 +1,13 @@
 ## Descrição do website
 * ### Visão Geral
     A navegação simples e intuitiva do menu principal já aparenta ter varias funções e abas diferentes no seu header para o usuário logo de primeira impressão, isso para instigar o usuário a explorar os diversos temas do site como mostra a foto abaixo:
+
 ![](https://media.discordapp.net/attachments/293857942824943617/878027732213174292/Captura_de_Tela_201.png?width=1038&height=584)
 as noticias dispostas logo após a a barra de opções faz também com que essa seja o foco da visão do usuário para que ele escolha um tema ou uma noticia logo de começo facilitando o engajamento do site e a praticidade
 
     Logo após escolher um tema o site disponibiliza outra header para se especializar ainda mais profundamente em um assunto(se aplica em quase todas as opções do header inicial, menos a sessão "magazine").
     Por exemplo a parte de aprendizado, abre novas sessões com relação a qual tema do aprendizado:
+
 ![](https://media.discordapp.net/attachments/293857942824943617/878027822491369562/Captura_de_Tela_202.png?width=1038&height=584)
     esse ideia de opções adentrando cada vez mais em um escopo de determinado tema é a principal navegação do site e por isso é bastante intuitivo.
 
