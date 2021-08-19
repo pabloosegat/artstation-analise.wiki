@@ -4,7 +4,12 @@
 ![](https://media.discordapp.net/attachments/293857942824943617/878027732213174292/Captura_de_Tela_201.png?width=1038&height=584)
 as noticias dispostas logo após a a barra de opções faz também com que essa seja o foco da visão do usuário para que ele escolha um tema ou uma noticia logo de começo facilitando o engajamento do site e a praticidade
 
-logo após escolher um tema o site disponibiliza outra header para se especializar ainda mais profundamente em um assunto(funciona em todas as opções do header inicial)
+    logo após escolher um tema o site disponibiliza outra header para se especializar ainda mais profundamente em um assunto(se aplica em quase todas as opções do header inicial, menos a sessão "magazine")
+    por exemplo a parte de aprendizado, abre novas sessões com relação a qual tema do aprendizado:
+https://media.discordapp.net/attachments/293857942824943617/878027822491369562/Captura_de_Tela_202.png?width=1038&height=584
+    esse ideia de opções adentrando cada vez mais em um escopo de determinado tema é a principal navegação do site e por isso é bastante intuitivo.
+
+
 * ### Facilidade de uso
     O website é bem intuitivo e de fácil uso, pois seu design é simples, mesmo alguém que não seja familiarizado com o website, com pouco tempo de uso o usuário consegue navegar de forma tranquila. O foco do ArtStation é a arte, então seu design foi feito com poucos textos e mais foco nas imagens, projetos, produtos e notícias.
 
