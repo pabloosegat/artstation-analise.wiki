@@ -1,6 +1,6 @@
 ## Descrição do website
 
-* ### Endereço do projeto
+* ### Endereço
     https://www.artstation.com
 
 * ### Tema/área/objetivo do website/serviço de Internet
